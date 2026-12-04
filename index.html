@@ -1394,10 +1394,10 @@
         </div>
       </div>
 
-      <!-- THE FORMULA HEAVYWEIGHTS (25% REMOVED AS REQUESTED) -->
+      <!-- THE FORMULA HEAVYWEIGHTS & FULL INGREDIENT / ALLERGEN TRANSPARENCY -->
       <div class="glass-card">
-        <span class="card-kicker">Inside The Bottle</span>
-        <h3 class="card-heading">The Formula Heavyweights</h3>
+        <span class="card-kicker">Inside The Bottle &amp; Allergen Info</span>
+        <h3 class="card-heading">The Formula Heavyweights &amp; Botanical Oils</h3>
 
         <div class="info-item">
           <div class="info-title gold">&bull; Methyl Salicylate</div>
@@ -1412,8 +1412,15 @@
           <div class="info-body">Eliminates heavy surface greasiness and drives active oils cleanly into the skin.</div>
         </div>
         <div class="info-item">
-          <div class="info-title gold">&bull; Menthol Crystals &amp; Clove Bud</div>
+          <div class="info-title gold">&bull; Menthol Crystals &amp; Clove Bud Oil</div>
           <div class="info-body">Crisp initial cooling kick followed immediately by deep, long-lasting thermal heat.</div>
+        </div>
+        <div class="info-item">
+          <div class="info-title gold">&bull; Essential Oil &amp; Carrier Blend (Eucalyptus, Camphor, Black Pepper &amp; Sweet Almond / Seed Oils)</div>
+          <div class="info-body">
+            Infused with aromatic warming botanicals and skin-conditioning carrier oils for smooth glide without clogging pores.<br><br>
+            <b style="color: #ffab40;">Allergen &amp; Sensitivity Notice:</b> Contains natural essential oil components (including <i>Eugenol, Limonene, Linalool</i>) and nut/seed-derived carrier oils. Not suitable for anyone with salicylate (aspirin) sensitivity, nut allergies, or sensitive skin. Always perform a 24-hour patch test on a small area before matchday use.
+          </div>
         </div>
       </div>
     </section>
@@ -1699,11 +1706,26 @@
       const lb = document.getElementById('flyer-lightbox');
       const lbImg = document.getElementById('lightbox-img');
       const lbTitle = document.getElementById('lightbox-title');
+      lbImg.style.display = 'block';
+      const oldPh = lbImg.parentElement.querySelector('.img-placeholder');
+      if (oldPh) oldPh.remove();
+      lbImg.dataset.triedFallback = '';
+      lbImg.dataset.fallback = src.toUpperCase().replace('.JPG', '.jpg');
+      lbImg.onerror = function() { handleImgFallback(this); };
       lbImg.src = src;
       lbTitle.textContent = title;
       lb.classList.add('open');
       document.body.style.overflow = 'hidden';
     }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        const lb = document.getElementById('flyer-lightbox');
+        if (lb && lb.classList.contains('open')) {
+          closeLightbox(e, true);
+        }
+      }
+    });
 
     function closeLightbox(e, force) {
       if (force || e.target.id === 'flyer-lightbox') {
