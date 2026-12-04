@@ -859,7 +859,7 @@
     }
 
     /* ==========================================================================
-       FLYERS GALLERY + FULLSCREEN LIGHTBOX MODAL (NO BROKEN NEW-TAB ERRORS)
+       FLYERS GALLERY + FULLSCREEN LIGHTBOX MODAL
        ========================================================================== */
     .flyers-grid {
       display: grid;
@@ -1088,10 +1088,10 @@
 </head>
 <body>
 
-  <!-- TOP BRAND HEADER -->
+  <!-- TOP BRAND HEADER (POINTS TO banner.jpg IN YOUR GITHUB REPO) -->
   <header class="brand-header">
     <div class="banner-frame">
-      <img src="https://i.postimg.cc/d1Kv0Hx4/landing-page-top-bit-for-canvajpeg.jpg" alt="BeSupreme INFERNO Athletic Thermal Massage Oil" loading="eager">
+      <img src="banner.jpg" data-fallback="BANNER.jpg" alt="BeSupreme INFERNO Athletic Thermal Massage Oil" loading="eager" onerror="handleImgFallback(this)">
     </div>
   </header>
 
@@ -1689,7 +1689,6 @@
         img.src = img.dataset.fallback;
         return;
       }
-      // Clean styled placeholder if previewed locally without image files in same folder
       img.style.display = 'none';
       const parent = img.parentElement;
       if (parent && !parent.querySelector('.img-placeholder')) {
