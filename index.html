@@ -3,562 +3,698 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title>INFERNO™ | BeSupreme Sports & Athletic Wellness</title>
+  <title>INFERNO™ | BeSupreme Athletic Thermal Massage Oil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@400;500;600;700;800;900&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
   <style>
-    /* RESET & CORE VARIABLES */
+    /* ==========================================================================
+       RESET & LUXURY ATHLETIC VARIABLES
+       ========================================================================== */
     *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
     :root {
-      --bg-pitch: #070709;
-      --bg-carbon: #0d0e12;
-      --bg-card: #13141b;
-      --bg-card-inner: #0a0b0e;
-      --border-subtle: #222533;
-      --gold-light: #fbeea4;
-      --gold-main: #d4af37;
-      --gold-dark: #8c6d1d;
-      --gold-border: rgba(212, 175, 55, 0.45);
-      --flame-fire: #ff2a00;
-      --flame-amber: #ff8800;
-      --flame-glow: rgba(255, 68, 0, 0.4);
-      --text-white: #f5f6fa;
-      --text-muted: #9ba1b0;
-      --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    }
-    body {
-      background-color: var(--bg-pitch);
-      background-image: 
-        radial-gradient(circle at 50% 0%, rgba(255, 68, 0, 0.18) 0%, transparent 55%),
-        radial-gradient(rgba(212, 175, 55, 0.05) 1px, transparent 1px);
-      background-size: 100% 100%, 26px 26px;
-      color: var(--text-white);
-      font-family: var(--font-stack);
-      line-height: 1.5;
-      -webkit-font-smoothing: antialiased;
-      padding-bottom: 60px;
+      --bg-void: #050507;
+      --bg-obsidian: #0a0b0f;
+      --bg-surface: #11131a;
+      --bg-elevated: #171a24;
+      --border-hairline: rgba(255, 255, 255, 0.08);
+      --border-gold: rgba(212, 175, 55, 0.38);
+      --border-gold-strong: rgba(212, 175, 55, 0.75);
+      --gold-champagne: #fdf2c5;
+      --gold-primary: #d4af37;
+      --gold-deep: #967418;
+      --ember-core: #ff3300;
+      --ember-glow: #ff7b00;
+      --wa-emerald: #25d366;
+      --text-primary: #f8f9fc;
+      --text-secondary: #a3a9ba;
+      --text-muted: #6e7588;
+      --font-display: 'Oswald', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: 'Cinzel', Georgia, serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-luxury: 0 20px 50px rgba(0, 0, 0, 0.85), 0 0 1px rgba(212, 175, 55, 0.3);
     }
 
-    /* TOP BANNER WRAPPER */
-    .top-banner-wrap {
-      max-width: 960px;
-      margin: 18px auto 10px;
-      padding: 0 16px;
+    body {
+      background-color: var(--bg-void);
+      background-image:
+        radial-gradient(ellipse 80% 45% at 50% -10%, rgba(255, 68, 0, 0.22) 0%, transparent 65%),
+        radial-gradient(ellipse 60% 40% at 50% 100%, rgba(212, 175, 55, 0.08) 0%, transparent 70%),
+        linear-gradient(180deg, #050507 0%, #090a0e 100%);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 96px;
+      overflow-x: hidden;
     }
-    .top-banner-card {
-      border: 1.5px solid var(--gold-border);
-      border-radius: 14px;
+
+    /* ==========================================================================
+       TOP HERO BANNER
+       ========================================================================== */
+    .brand-header {
+      max-width: 1020px;
+      margin: 14px auto 10px;
+      padding: 0 14px;
+    }
+    .banner-frame {
+      position: relative;
+      border-radius: var(--radius-lg);
       overflow: hidden;
-      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.8), 0 0 20px rgba(212, 175, 55, 0.15);
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.9), 0 0 28px rgba(212, 175, 55, 0.14);
       background: #000;
     }
-    .top-banner-card img {
+    .banner-frame img {
       width: 100%;
       height: auto;
       display: block;
       object-fit: cover;
     }
 
-    /* PROMO VIDEO SECTION */
-    .promo-video-wrap {
-      max-width: 860px;
-      margin: 18px auto 6px;
-      padding: 0 16px;
+    /* ==========================================================================
+       STICKY GLASSMORPHISM 5-TAB NAVIGATION BAR
+       ========================================================================== */
+    .nav-dock {
+      position: sticky;
+      top: 0;
+      z-index: 950;
+      background: rgba(8, 9, 13, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-gold);
+      padding: 10px 10px;
+      margin-bottom: 22px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.85);
     }
-    .promo-video-card {
-      background: var(--bg-card);
-      border: 1.5px solid var(--gold-border);
-      border-radius: 14px;
-      overflow: hidden;
-      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.85), 0 0 24px rgba(255, 68, 0, 0.2);
+    .nav-track {
+      max-width: 1020px;
+      margin: 0 auto;
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
     }
-    .promo-video-header {
-      background: linear-gradient(90deg, #161006 0%, #261604 50%, #161006 100%);
-      border-bottom: 1px solid var(--gold-border);
-      padding: 8px 14px;
-      text-align: center;
-      font-size: 0.78rem;
-      font-weight: 800;
-      letter-spacing: 1.2px;
+    .nav-track::-webkit-scrollbar {
+      display: none;
+    }
+    @media (min-width: 680px) {
+      .nav-track {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 10px;
+      }
+    }
+    .nav-pill {
+      flex: 0 0 auto;
+      min-width: 108px;
+      background: rgba(23, 26, 36, 0.75);
+      border: 1px solid var(--border-hairline);
+      color: var(--text-secondary);
+      padding: 10px 10px;
+      border-radius: 10px;
+      font-family: var(--font-display);
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
       text-transform: uppercase;
-      color: var(--gold-light);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      white-space: nowrap;
     }
-    .promo-video-card video {
-      width: 100%;
-      max-height: 490px;
-      display: block;
-      background: #000;
-      object-fit: contain;
+    @media (min-width: 680px) {
+      .nav-pill {
+        min-width: 0;
+        font-size: 0.9rem;
+      }
+    }
+    .nav-pill:hover {
+      border-color: var(--border-gold);
+      color: #fff;
+      background: rgba(32, 36, 50, 0.9);
+    }
+    .nav-pill.active {
+      background: linear-gradient(135deg, #ff4500 0%, #b81d00 100%);
+      color: #fff;
+      border-color: #ff8c5a;
+      box-shadow: 0 4px 18px rgba(255, 51, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.3);
     }
 
-    /* CONTAINER */
-    .container {
-      max-width: 860px;
+    /* ==========================================================================
+       CONTAINER & TAB PANELS
+       ========================================================================== */
+    .shell {
+      max-width: 960px;
       margin: 0 auto;
       padding: 0 16px;
     }
-
-    /* HERO SECTION */
-    .hero-title-area {
-      text-align: center;
-      margin-top: 14px;
+    .tab-panel {
+      display: none;
+      animation: panelReveal 0.28s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    .hero-title {
-      font-size: clamp(3.2rem, 10vw, 5.8rem);
-      font-weight: 900;
-      letter-spacing: 3px;
+    .tab-panel.active {
+      display: block;
+    }
+    @keyframes panelReveal {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ==========================================================================
+       TYPOGRAPHY & SECTION HEADERS
+       ========================================================================== */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(212, 175, 55, 0.14), rgba(212, 175, 55, 0.05));
+      border: 1px solid var(--border-gold);
+      color: var(--gold-champagne);
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 1.4px;
       text-transform: uppercase;
-      background: linear-gradient(180deg, #ffffff 0%, #ffc400 25%, #ff3b00 70%, #990000 100%);
+      margin-bottom: 12px;
+    }
+    .section-head {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .section-head h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 4.5vw, 2.35rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.8px;
+      background: linear-gradient(180deg, #fff 15%, var(--gold-champagne) 60%, var(--gold-primary) 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 0 24px rgba(255, 68, 0, 0.65));
-      line-height: 1.05;
+      line-height: 1.15;
+    }
+    .section-head p {
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      max-width: 620px;
+      margin: 6px auto 0;
+    }
+
+    /* ==========================================================================
+       HERO SHOWCASE
+       ========================================================================== */
+    .hero-block {
+      text-align: center;
+      padding: 6px 0 18px;
+    }
+    .inferno-wordmark {
+      font-family: var(--font-display);
+      font-size: clamp(3.4rem, 11vw, 6rem);
+      font-weight: 700;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      background: linear-gradient(180deg, #ffffff 0%, #ffd54f 28%, #ff3d00 72%, #8e0000 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 6px 28px rgba(255, 51, 0, 0.55));
+      line-height: 1;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 12px;
+      gap: 14px;
     }
-    .flame-icon {
-      font-size: clamp(2rem, 6vw, 3.5rem);
+    .flame-pulse {
+      font-size: clamp(2.1rem, 6vw, 3.4rem);
       -webkit-text-fill-color: initial;
-      filter: drop-shadow(0 0 12px #ff4400);
-      animation: pulseFlame 1.8s ease-in-out infinite alternate;
+      filter: drop-shadow(0 0 14px rgba(255, 68, 0, 0.8));
+      animation: emberBreath 2s ease-in-out infinite alternate;
     }
-    @keyframes pulseFlame {
-      0% { transform: scale(0.95); opacity: 0.85; }
-      100% { transform: scale(1.1); opacity: 1; }
+    @keyframes emberBreath {
+      0% { transform: scale(0.94); opacity: 0.88; }
+      100% { transform: scale(1.08); opacity: 1; }
+    }
+    .hero-tagline {
+      font-family: var(--font-display);
+      font-size: clamp(1.1rem, 3.2vw, 1.55rem);
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: var(--gold-primary);
+      text-transform: uppercase;
+      margin-top: 8px;
+    }
+    .hero-subline {
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      color: var(--ember-glow);
+      text-transform: uppercase;
+      margin-top: 3px;
     }
 
-    .badge-weekend {
-      display: inline-block;
-      margin: 10px auto;
-      background: rgba(212, 175, 55, 0.1);
-      border: 1px solid var(--gold-border);
-      color: var(--gold-light);
-      padding: 6px 18px;
+    /* 3-PILLAR VALUE STRIP */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 20px 0;
+    }
+    @media (min-width: 680px) {
+      .pillars-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+      }
+    }
+    .pillar-item {
+      background: linear-gradient(180deg, rgba(23, 26, 36, 0.85) 0%, rgba(13, 15, 21, 0.95) 100%);
+      border: 1px solid var(--border-hairline);
+      border-top: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      text-align: left;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .pillar-icon {
+      font-size: 1.35rem;
+      line-height: 1.2;
+    }
+    .pillar-text {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.4;
+    }
+    .pillar-text strong {
+      color: #fff;
+      display: block;
+      font-size: 0.92rem;
+      margin-bottom: 2px;
+    }
+
+    /* MANDATORY SHAKE NOTICE */
+    .shake-alert {
+      background: linear-gradient(90deg, rgba(255, 51, 0, 0.14) 0%, rgba(255, 123, 0, 0.2) 50%, rgba(255, 51, 0, 0.14) 100%);
+      border: 1px solid rgba(255, 85, 0, 0.65);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      text-align: center;
+      font-size: 0.86rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      color: #fff;
+      margin: 16px 0 28px;
+      box-shadow: 0 0 24px rgba(255, 51, 0, 0.18);
+    }
+
+    /* ==========================================================================
+       STOREFRONT PACK CARDS (HIGH-END E-COMMERCE)
+       ========================================================================== */
+    .packs-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+    @media (min-width: 760px) {
+      .packs-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+    }
+    .pack-card {
+      background: linear-gradient(180deg, #141721 0%, #0d0f15 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-luxury);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .pack-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold-champagne);
+    }
+    .pack-card.popular {
+      border: 1.5px solid #ff5500;
+      box-shadow: 0 22px 55px rgba(255, 51, 0, 0.25), 0 0 0 1px rgba(255, 85, 0, 0.3);
+    }
+    .pack-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: radial-gradient(circle at center, #241208 0%, #08080b 85%);
+      overflow: hidden;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .pack-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+    .pack-card:hover .pack-media img {
+      transform: scale(1.03);
+    }
+    .pack-ribbon {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      padding: 5px 12px;
       border-radius: 999px;
-      font-size: 0.82rem;
+      font-family: var(--font-display);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      z-index: 2;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.75);
+    }
+    .ribbon-gold {
+      background: linear-gradient(135deg, #fbeea4 0%, #c89d28 100%);
+      color: #090a0e;
+    }
+    .ribbon-fire {
+      background: linear-gradient(135deg, #ff5500 0%, #b81d00 100%);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    .pack-content {
+      padding: 18px 16px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 10px;
+    }
+    .pack-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .pack-name {
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: #fff;
+    }
+    .pack-unit-tag {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--gold-champagne);
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      padding: 2px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .pack-desc {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+    .pack-desc b {
+      color: #fff;
+    }
+    .pack-actions {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    /* LUXURY ACTION BUTTONS */
+    .btn-collect {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: linear-gradient(180deg, #261e0a 0%, #151106 100%);
+      border: 1px solid var(--gold-primary);
+      color: var(--gold-champagne);
+      text-decoration: none;
+      text-align: center;
+      box-shadow: 0 4px 16px rgba(212, 175, 55, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+      transition: all 0.18s ease;
+    }
+    .btn-collect:hover {
+      background: linear-gradient(180deg, #33280d 0%, #1d1708 100%);
+      border-color: var(--gold-champagne);
+      transform: translateY(-1px);
+    }
+    .btn-post {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: linear-gradient(180deg, #ff4d00 0%, #c91e00 100%);
+      border: 1px solid #ff8552;
+      color: #fff;
+      text-decoration: none;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(255, 51, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      transition: all 0.18s ease;
+    }
+    .btn-post:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+    .btn-main-label {
+      font-family: var(--font-display);
+      font-size: 1.02rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+    .btn-sub-label {
+      font-size: 0.7rem;
+      font-weight: 600;
+      opacity: 0.88;
+      margin-top: 1px;
+    }
+    .btn-wa-outline {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 12px;
+      border-radius: 9px;
+      background: rgba(37, 211, 102, 0.08);
+      border: 1px solid rgba(37, 211, 102, 0.42);
+      color: #69f0ae;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: all 0.18s ease;
+    }
+    .btn-wa-outline:hover {
+      background: rgba(37, 211, 102, 0.18);
+      border-color: #69f0ae;
+    }
+
+    /* CHECKOUT TRUST BAR */
+    .trust-strip {
+      margin-top: 20px;
+      background: rgba(17, 19, 26, 0.9);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+    .trust-strip b {
+      color: var(--gold-champagne);
+    }
+    .trust-strip a {
+      color: #69f0ae;
+      font-weight: 800;
+      text-decoration: underline;
+    }
+
+    /* ==========================================================================
+       CARDS, DOSAGE PROTOCOLS & RULES
+       ========================================================================== */
+    .glass-card {
+      background: linear-gradient(180deg, #131620 0%, #0c0e14 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 22px 20px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow-luxury);
+    }
+    .card-kicker {
+      display: inline-block;
+      font-size: 0.72rem;
       font-weight: 800;
       letter-spacing: 1.2px;
       text-transform: uppercase;
-      box-shadow: 0 0 14px rgba(212, 175, 55, 0.15);
-    }
-
-    .engine-stack {
-      margin: 12px 0 16px;
-    }
-    .engine-line-1 {
-      font-size: clamp(1.2rem, 3.5vw, 1.85rem);
-      font-weight: 900;
-      color: var(--gold-main);
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      text-shadow: 0 2px 10px rgba(0,0,0,0.8);
-    }
-    .engine-line-2 {
-      font-size: clamp(0.95rem, 2.8vw, 1.3rem);
-      font-weight: 800;
-      color: var(--flame-amber);
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-top: 4px;
-    }
-
-    .bullet-points-box {
-      background: rgba(13, 14, 18, 0.8);
-      border: 1px solid var(--border-subtle);
-      border-radius: 12px;
-      padding: 14px 20px;
-      margin: 16px auto;
-      text-align: left;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .bullet-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      font-size: 0.98rem;
-      color: #e0e2ec;
-    }
-    .bullet-item b {
-      color: #fff;
-    }
-
-    /* PUNCHLINE BANNER */
-    .punchline-banner {
-      background: linear-gradient(90deg, #181105 0%, #2e1c02 50%, #181105 100%);
-      border: 1.5px solid var(--gold-main);
-      border-radius: 10px;
-      padding: 12px 16px;
-      text-align: center;
-      margin: 20px 0;
-      font-size: clamp(1.05rem, 3vw, 1.35rem);
-      font-weight: 900;
-      color: #fff;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      box-shadow: 0 0 20px rgba(212, 175, 55, 0.25);
-    }
-    .punchline-banner span {
-      color: var(--gold-light);
-    }
-
-    /* SHAKE BANNER */
-    .shake-banner {
-      background: linear-gradient(90deg, rgba(255, 42, 0, 0.2) 0%, rgba(255, 136, 0, 0.25) 50%, rgba(255, 42, 0, 0.2) 100%);
-      border: 1.5px solid var(--flame-fire);
-      border-radius: 10px;
-      padding: 12px 16px;
-      text-align: center;
-      margin: 18px 0;
-      font-weight: 800;
-      color: #fff;
-      font-size: 0.95rem;
-      box-shadow: 0 0 22px rgba(255, 42, 0, 0.3);
-      animation: pulseWarning 2s infinite alternate;
-    }
-    @keyframes pulseWarning {
-      0% { border-color: var(--flame-fire); }
-      100% { border-color: var(--flame-amber); }
-    }
-
-    /* VERIFIED PROTOCOL CARD */
-    .protocol-card {
-      background: var(--bg-card);
-      border: 1.5px solid var(--gold-border);
-      border-radius: 14px;
-      padding: 22px 20px;
-      margin: 24px 0;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.7);
-    }
-    .protocol-badge {
-      display: inline-block;
-      background: rgba(255, 68, 0, 0.15);
-      border: 1px solid var(--flame-fire);
-      color: #ffaa88;
-      font-size: 0.75rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      padding: 4px 12px;
+      color: var(--ember-glow);
+      background: rgba(255, 68, 0, 0.12);
+      border: 1px solid rgba(255, 68, 0, 0.4);
+      padding: 4px 10px;
       border-radius: 6px;
-      margin-bottom: 12px;
-      letter-spacing: 1px;
+      margin-bottom: 10px;
     }
-    .protocol-heading {
-      font-size: 1.25rem;
-      font-weight: 900;
-      color: var(--gold-main);
-      text-transform: uppercase;
-      margin-bottom: 8px;
-    }
-    .timing-highlight {
-      background: #090a0e;
-      border-left: 3px solid var(--flame-amber);
-      padding: 12px 14px;
-      border-radius: 0 8px 8px 0;
-      margin: 12px 0 18px;
-      font-size: 0.92rem;
-      color: #cfd3e0;
-    }
-    .timing-highlight b {
-      color: #fff;
-    }
-
-    /* STATS GRID */
-    .stat-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      margin-top: 16px;
-    }
-    @media (min-width: 600px) {
-      .stat-grid {
-        grid-template-columns: repeat(4, 1fr);
-      }
-    }
-    .stat-box {
-      background: #090a0e;
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 12px 10px;
-      text-align: center;
-    }
-    .stat-label {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
+    .card-heading {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
       font-weight: 700;
-      letter-spacing: 0.5px;
-    }
-    .stat-val {
-      font-size: 1.15rem;
-      font-weight: 900;
-      color: var(--gold-light);
-      margin-top: 4px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--gold-champagne);
+      margin-bottom: 12px;
     }
 
-    /* CTA BUTTONS */
-    .cta-container {
-      margin: 22px 0 10px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .cta-grid {
+    /* DOSAGE TIERS GRID */
+    .dosage-tiers {
       display: grid;
       grid-template-columns: 1fr;
       gap: 12px;
+      margin: 14px 0;
     }
-    @media (min-width: 620px) {
-      .cta-grid {
-        grid-template-columns: repeat(2, 1fr);
+    @media (min-width: 640px) {
+      .dosage-tiers {
+        grid-template-columns: repeat(3, 1fr);
       }
     }
-    .btn-fire {
-      background: linear-gradient(180deg, #ff5500 0%, #d82200 100%);
-      color: #fff;
-      font-size: 1.05rem;
-      font-weight: 900;
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
-      padding: 16px 18px;
-      border-radius: 10px;
-      text-decoration: none;
+    .tier-box {
+      background: #08090d;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 16px 14px;
       text-align: center;
-      border: 1px solid #ff7733;
-      box-shadow: 0 6px 20px rgba(255, 42, 0, 0.45), inset 0 1px 0 rgba(255,255,255,0.3);
-      transition: transform 0.15s ease, filter 0.15s ease;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 3px;
     }
-    .btn-fire:hover {
-      filter: brightness(1.1);
-      transform: translateY(-2px);
+    .tier-box.hot {
+      border-color: rgba(255, 68, 0, 0.55);
+      background: linear-gradient(180deg, rgba(255, 51, 0, 0.1) 0%, #08090d 100%);
     }
-    .btn-fire:active {
-      transform: translateY(0);
-    }
-    .btn-gold {
-      background: linear-gradient(180deg, #2b2109 0%, #171205 100%);
-      color: var(--gold-light);
-      font-size: 1.05rem;
-      font-weight: 900;
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
-      padding: 16px 18px;
-      border-radius: 10px;
-      text-decoration: none;
-      text-align: center;
-      border: 1.5px solid var(--gold-main);
-      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.22), inset 0 1px 0 rgba(251, 238, 164, 0.2);
-      transition: transform 0.15s ease, filter 0.15s ease;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 3px;
-    }
-    .btn-gold:hover {
-      filter: brightness(1.15);
-      transform: translateY(-2px);
-    }
-    .btn-gold:active {
-      transform: translateY(0);
-    }
-    .btn-note {
-      font-size: 0.72rem;
+    .tier-drops {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
       font-weight: 700;
-      letter-spacing: 0.5px;
-      opacity: 0.9;
+      color: var(--gold-champagne);
     }
-    .btn-subtext {
-      text-align: center;
-      font-size: 0.88rem;
-      color: var(--text-muted);
-      margin-top: 2px;
+    .tier-box.hot .tier-drops {
+      color: #ff6a33;
     }
-    .btn-subtext b {
-      color: var(--gold-light);
-    }
-
-    /* DOSSIER SECTION (TABS) */
-    .dossier-wrap {
-      margin: 40px 0;
-    }
-    .section-title {
-      text-align: center;
-      font-size: clamp(1.4rem, 4vw, 2rem);
-      font-weight: 900;
-      color: var(--gold-main);
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      margin-bottom: 6px;
-    }
-    .section-subtitle {
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.92rem;
-      margin-bottom: 20px;
-    }
-    .tab-bar {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      margin-bottom: 14px;
-    }
-    .tab-btn {
-      background: var(--bg-carbon);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-muted);
-      padding: 10px 6px;
-      border-radius: 8px;
-      font-size: 0.78rem;
+    .tier-name {
+      font-size: 0.8rem;
       font-weight: 800;
       text-transform: uppercase;
-      cursor: pointer;
-      text-align: center;
-      transition: all 0.2s ease;
-    }
-    .tab-btn.active {
-      background: linear-gradient(180deg, #ff4400 0%, #aa1a00 100%);
+      letter-spacing: 0.8px;
       color: #fff;
-      border-color: #ff7733;
-      box-shadow: 0 4px 14px rgba(255, 68, 0, 0.4);
+      margin: 4px 0;
     }
-    .tab-content {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: 12px;
-      padding: 22px 18px;
-    }
-    .tab-pane {
-      display: none;
-    }
-    .tab-pane.active {
-      display: block;
+    .tier-detail {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      line-height: 1.4;
     }
 
-    /* DOSSIER CONTENT STYLING */
-    .rule-card {
-      background: #090a0e;
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 14px;
+    /* INFO ROWS */
+    .info-item {
+      background: #08090d;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 15px 16px;
       margin-bottom: 12px;
     }
-    .rule-title {
-      font-size: 0.95rem;
-      font-weight: 900;
-      margin-bottom: 4px;
+    .info-item:last-child {
+      margin-bottom: 0;
     }
-    .rule-title.danger { color: #ff4444; }
-    .rule-title.warning { color: var(--flame-amber); }
-    .rule-title.gold { color: var(--gold-main); }
-    .rule-desc {
-      font-size: 0.88rem;
-      color: #b5b9c8;
-      line-height: 1.45;
-    }
-
-    /* TABLE */
-    .compare-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.82rem;
-      margin-top: 10px;
-    }
-    .compare-table th {
-      background: #090a0e;
-      color: var(--gold-main);
-      padding: 10px 8px;
-      text-align: left;
-      border: 1px solid var(--border-subtle);
+    .info-title {
+      font-size: 0.94rem;
+      font-weight: 800;
       text-transform: uppercase;
-      font-size: 0.72rem;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.4px;
+      margin-bottom: 5px;
     }
-    .compare-table td {
-      padding: 10px 8px;
-      border: 1px solid var(--border-subtle);
-      color: #cfd3e0;
+    .info-title.gold { color: var(--gold-primary); }
+    .info-title.red { color: #ff5252; }
+    .info-title.amber { color: var(--ember-glow); }
+    .info-body {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
     }
-    .compare-table tr:nth-child(even) {
-      background: rgba(255,255,255,0.02);
-    }
-    .highlight-col {
-      background: rgba(255, 68, 0, 0.08) !important;
-      font-weight: 700;
-      color: #fff !important;
-      border-left: 1.5px solid var(--flame-fire) !important;
-      border-right: 1.5px solid var(--flame-fire) !important;
+    .info-body b {
+      color: #fff;
     }
 
-    /* CALCULATOR */
-    .calc-card {
-      background: var(--bg-card);
-      border: 1.5px solid var(--gold-border);
-      border-radius: 14px;
-      padding: 24px 20px;
-      margin: 40px 0;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.7);
-    }
+    /* ==========================================================================
+       INTERACTIVE CALCULATOR
+       ========================================================================== */
     .toggle-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 10px;
-      margin: 16px 0 20px;
+      margin: 14px 0 20px;
     }
-    @media (min-width: 550px) {
+    @media (min-width: 580px) {
       .toggle-grid {
         grid-template-columns: repeat(4, 1fr);
       }
     }
     .muscle-btn {
-      background: #090a0e;
-      border: 1px solid var(--border-subtle);
-      color: var(--text-muted);
-      padding: 10px 8px;
-      border-radius: 8px;
+      background: #08090d;
+      border: 1px solid var(--border-hairline);
+      color: var(--text-secondary);
+      padding: 11px 8px;
+      border-radius: 9px;
       font-size: 0.82rem;
       font-weight: 700;
       cursor: pointer;
       text-align: center;
-      transition: all 0.15s ease;
+      transition: all 0.18s ease;
     }
     .muscle-btn.active {
-      background: rgba(212, 175, 55, 0.15);
-      border-color: var(--gold-main);
+      background: rgba(212, 175, 55, 0.16);
+      border-color: var(--gold-primary);
       color: #fff;
-      box-shadow: 0 0 12px rgba(212, 175, 55, 0.25);
+      box-shadow: 0 0 14px rgba(212, 175, 55, 0.2);
     }
-
     .slider-wrap {
-      margin: 20px 0 24px;
+      margin: 18px 0 22px;
     }
     .slider-header {
       display: flex;
       justify-content: space-between;
-      margin-bottom: 8px;
-      font-size: 0.9rem;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 0.85rem;
       font-weight: 800;
     }
     .slider-header span:last-child {
-      color: var(--flame-amber);
+      color: var(--ember-glow);
     }
     input[type="range"] {
       width: 100%;
-      height: 8px;
-      background: #222533;
-      border-radius: 4px;
+      height: 7px;
+      background: #1f2330;
+      border-radius: 999px;
       outline: none;
       -webkit-appearance: none;
     }
@@ -567,547 +703,1017 @@
       width: 24px;
       height: 24px;
       border-radius: 50%;
-      background: var(--flame-fire);
+      background: linear-gradient(135deg, #ff6a00, #d42200);
       border: 2px solid #fff;
-      box-shadow: 0 0 10px #ff4400;
+      box-shadow: 0 0 12px rgba(255, 68, 0, 0.8);
       cursor: pointer;
     }
-
-    .calc-results {
-      background: #090a0e;
-      border: 1px solid var(--border-subtle);
-      border-radius: 10px;
-      padding: 16px;
+    .calc-readout {
+      background: #08090d;
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 16px 10px;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 8px;
       text-align: center;
     }
-    .res-label {
-      font-size: 0.72rem;
+    .readout-lbl {
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.8px;
       color: var(--text-muted);
       text-transform: uppercase;
+    }
+    .readout-val {
+      font-family: var(--font-display);
+      font-size: clamp(1.3rem, 4vw, 1.9rem);
       font-weight: 700;
-    }
-    .res-val {
-      font-size: clamp(1.2rem, 3.5vw, 1.8rem);
-      font-weight: 900;
       color: #fff;
-      margin-top: 4px;
+      margin-top: 3px;
     }
-    .res-val.green { color: #00e676; }
-    .res-val.gold { color: var(--gold-light); }
+    .readout-val.gold { color: var(--gold-champagne); }
+    .readout-val.green { color: #00e676; }
 
-    /* FOOTER & SUPPLY */
-    .supply-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: 14px;
-      padding: 24px 20px;
-      text-align: center;
-      margin-top: 30px;
+    /* ==========================================================================
+       VIDEO PLAYER CARD
+       ========================================================================== */
+    .video-shell {
+      background: #08090d;
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-luxury);
     }
-    .support-box {
-      background: #090a0e;
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 14px;
-      margin: 18px 0;
-      font-size: 0.88rem;
+    .video-bar {
+      background: linear-gradient(90deg, #181105 0%, #2a1a04 50%, #181105 100%);
+      border-bottom: 1px solid var(--border-gold);
+      padding: 11px 14px;
+      text-align: center;
+      font-family: var(--font-display);
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--gold-champagne);
+    }
+    .video-shell video {
+      width: 100%;
+      max-height: 520px;
+      display: block;
+      background: #000;
+      object-fit: contain;
+    }
+    .video-steps {
+      padding: 12px 14px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      border-top: 1px solid var(--border-hairline);
+    }
+    .video-steps b {
+      color: #fff;
+    }
+
+    /* ==========================================================================
+       STATS & REVIEWS
+       ========================================================================== */
+    .stat-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 16px;
+    }
+    @media (min-width: 600px) {
+      .stat-row {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+    .stat-tile {
+      background: #08090d;
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 13px 10px;
+      text-align: center;
+    }
+    .stat-tile span {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
       color: var(--text-muted);
     }
-    .support-box a {
-      color: var(--gold-main);
-      text-decoration: none;
-      font-weight: 700;
+    .stat-tile strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--gold-champagne);
+      margin-top: 4px;
     }
-    .disclaimer-text {
-      font-size: 0.75rem;
-      color: #6c7285;
-      line-height: 1.4;
-      margin-top: 18px;
-      text-align: center;
+    .stars {
+      color: #ffc400;
+      font-size: 0.95rem;
+      letter-spacing: 1.5px;
+      margin-bottom: 5px;
+    }
+    .reviewer {
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: var(--gold-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-top: 8px;
     }
 
-    /* FLYERS GALLERY SECTION */
-    .gallery-section {
-      margin: 45px 0 20px;
+    /* COMPARISON TABLE */
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+      margin-top: 8px;
     }
+    .spec-table th {
+      background: #08090d;
+      color: var(--gold-champagne);
+      padding: 11px 10px;
+      text-align: left;
+      border: 1px solid var(--border-hairline);
+      font-family: var(--font-display);
+      font-size: 0.8rem;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+    .spec-table td {
+      padding: 11px 10px;
+      border: 1px solid var(--border-hairline);
+      color: var(--text-secondary);
+    }
+    .spec-table td.inferno-col {
+      background: rgba(255, 51, 0, 0.09);
+      color: #fff;
+      font-weight: 700;
+      border-left: 1px solid rgba(255, 85, 0, 0.5);
+      border-right: 1px solid rgba(255, 85, 0, 0.5);
+    }
+
+    /* ==========================================================================
+       FLYERS GALLERY + FULLSCREEN LIGHTBOX MODAL (NO BROKEN NEW-TAB ERRORS)
+       ========================================================================== */
     .flyers-grid {
       display: grid;
       grid-template-columns: 1fr;
       gap: 18px;
-      margin-top: 20px;
     }
-    @media (min-width: 620px) {
+    @media (min-width: 640px) {
       .flyers-grid {
         grid-template-columns: repeat(2, 1fr);
       }
     }
-    .flyer-card {
-      background: var(--bg-card);
-      border: 1.5px solid var(--gold-border);
-      border-radius: 12px;
+    .flyer-tile {
+      background: #0d0f15;
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
       overflow: hidden;
-      text-decoration: none;
+      cursor: pointer;
       display: flex;
       flex-direction: column;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65);
-      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7);
+      transition: transform 0.2s ease, border-color 0.2s ease;
     }
-    .flyer-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--flame-amber);
-      box-shadow: 0 12px 30px rgba(255, 68, 0, 0.35);
+    .flyer-tile:hover {
+      transform: translateY(-3px);
+      border-color: var(--ember-glow);
     }
-    .flyer-img-wrap {
+    .flyer-thumb {
       position: relative;
-      background: #000;
       width: 100%;
       aspect-ratio: 16 / 9;
+      background: #06070a;
       overflow: hidden;
     }
-    .flyer-img-wrap img {
+    .flyer-thumb img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
       transition: transform 0.3s ease;
     }
-    .flyer-card:hover .flyer-img-wrap img {
+    .flyer-tile:hover .flyer-thumb img {
       transform: scale(1.03);
     }
-    .flyer-overlay {
+    .flyer-zoom-pill {
       position: absolute;
-      bottom: 8px;
-      right: 8px;
-      background: rgba(0, 0, 0, 0.78);
-      border: 1px solid var(--gold-border);
-      border-radius: 6px;
-      padding: 4px 10px;
-      backdrop-filter: blur(4px);
-    }
-    .zoom-badge {
+      bottom: 10px;
+      right: 10px;
+      background: rgba(5, 5, 7, 0.85);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-champagne);
       font-size: 0.72rem;
       font-weight: 800;
-      color: var(--gold-light);
+      letter-spacing: 0.6px;
       text-transform: uppercase;
-      letter-spacing: 0.5px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      backdrop-filter: blur(6px);
     }
-    .flyer-caption {
-      padding: 12px 14px;
-      background: #090a0e;
-      border-top: 1px solid var(--border-subtle);
+    .flyer-meta {
+      padding: 13px 15px;
+      background: #090a0f;
+      border-top: 1px solid var(--border-hairline);
     }
-    .caption-tag {
+    .flyer-meta span {
+      display: block;
       font-size: 0.68rem;
       font-weight: 800;
-      color: var(--flame-amber);
-      letter-spacing: 1px;
+      letter-spacing: 1.1px;
       text-transform: uppercase;
+      color: var(--ember-glow);
     }
-    .caption-title {
-      font-size: 0.95rem;
+    .flyer-meta strong {
+      display: block;
+      font-size: 0.96rem;
       font-weight: 800;
       color: #fff;
       margin-top: 2px;
+    }
+
+    /* FULLSCREEN LIGHTBOX MODAL */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: rgba(3, 3, 5, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 16px;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox.open {
+      display: flex;
+    }
+    .lightbox-top {
+      width: 100%;
+      max-width: 920px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 12px;
+    }
+    .lightbox-caption {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      color: var(--gold-champagne);
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+    .lightbox-close {
+      background: #1c1f2b;
+      border: 1px solid var(--border-gold);
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    .lightbox-img-box {
+      max-width: 920px;
+      max-height: 82vh;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border-gold);
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox-img-box img {
+      max-width: 100%;
+      max-height: 82vh;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* ==========================================================================
+       FOOTER & FLOATING WHATSAPP
+       ========================================================================== */
+    .footer-card {
+      background: linear-gradient(180deg, #12141d 0%, #090a0e 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 26px 20px;
+      text-align: center;
+      margin-top: 32px;
+      box-shadow: var(--shadow-luxury);
+    }
+    .btn-wa-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: linear-gradient(180deg, #25d366 0%, #169c49 100%);
+      color: #04180b;
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 14px 26px;
+      border-radius: 10px;
+      text-decoration: none;
+      border: 1px solid #80f5ac;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.32);
+      margin: 14px auto;
+      transition: transform 0.18s ease, filter 0.18s ease;
+    }
+    .btn-wa-primary:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+    }
+    .contact-strip {
+      background: #08090d;
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 14px;
+      margin: 14px 0;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+    .contact-strip a {
+      color: var(--gold-champagne);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .legal-note {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-top: 14px;
+    }
+
+    .wa-dock {
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      z-index: 980;
+      background: linear-gradient(180deg, #25d366 0%, #159445 100%);
+      color: #04180b;
+      font-family: var(--font-display);
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      padding: 12px 20px;
+      border-radius: 999px;
+      text-decoration: none;
+      border: 1.5px solid #8cf7b3;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.85), 0 0 20px rgba(37, 211, 102, 0.4);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.18s ease;
+    }
+    .wa-dock:hover {
+      transform: scale(1.04);
     }
   </style>
 </head>
 <body>
 
-  <!-- TOP PANORAMIC BANNER -->
-  <header class="top-banner-wrap">
-    <div class="top-banner-card">
+  <!-- TOP BRAND HEADER -->
+  <header class="brand-header">
+    <div class="banner-frame">
       <img src="https://i.postimg.cc/d1Kv0Hx4/landing-page-top-bit-for-canvajpeg.jpg" alt="BeSupreme INFERNO Athletic Thermal Massage Oil" loading="eager">
     </div>
   </header>
 
-  <!-- 30-SECOND MATCHDAY PROTOCOL VIDEO -->
-  <section class="promo-video-wrap">
-    <div class="promo-video-card">
-      <div class="promo-video-header">🔥 WATCH BEFORE USE: THE 30-SECOND INFERNO PROTOCOL</div>
-      <video controls playsinline preload="metadata" poster="https://i.postimg.cc/d1Kv0Hx4/landing-page-top-bit-for-canvajpeg.jpg">
-        <source src="inferno-promo.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-      </video>
+  <!-- STICKY 5-TAB NAVIGATION DOCK -->
+  <nav class="nav-dock" aria-label="Primary Navigation">
+    <div class="nav-track">
+      <button class="nav-pill active" data-tab="shop" onclick="switchView('shop')">🛒 Shop &amp; Packs</button>
+      <button class="nav-pill" data-tab="dosage" onclick="switchView('dosage')">💧 Dosage &amp; Calc</button>
+      <button class="nav-pill" data-tab="howto" onclick="switchView('howto')">🎬 How To Use</button>
+      <button class="nav-pill" data-tab="reviews" onclick="switchView('reviews')">⭐ Reviews</button>
+      <button class="nav-pill" data-tab="flyers" onclick="switchView('flyers')">📋 Matchday Flyers</button>
     </div>
-  </section>
+  </nav>
 
-  <main class="container">
+  <main class="shell">
 
-    <!-- HERO SECTION -->
-    <section class="hero-title-area">
-      <div class="hero-title">
-        <span class="flame-icon">🔥</span>
-        <span>INFERNO</span>
-        <span class="flame-icon">🔥</span>
-      </div>
-
-      <div>
-        <span class="badge-weekend">⚽ FORMULATED AND DESIGNED FOR THE FOOTBALLING WEEKEND WARRIORS</span>
-      </div>
-
-      <div class="engine-stack">
-        <div class="engine-line-1">THE TRIPLE THREAT ENGINE</div>
-        <div class="engine-line-2">PRE-MATCH FIRE • IN-GAME FURNACE • POST-SHOWER REHEAT</div>
-      </div>
-
-      <div class="bullet-points-box">
-        <div class="bullet-item">
-          <span>🔥</span>
-          <span><b>No gimmicks, no gentle creams</b> — just outright fire in a bottle.</span>
+    <!-- ========================================================================
+         TAB 1: SHOP & PACKS (DEFAULT VIEW)
+         ======================================================================== -->
+    <section class="tab-panel active" id="view-shop">
+      <div class="hero-block">
+        <div class="eyebrow">⚽ Formulated For Footballing Weekend Warriors</div>
+        <div>
+          <h1 class="inferno-wordmark">
+            <span class="flame-pulse">🔥</span>
+            <span>INFERNO</span>
+            <span class="flame-pulse">🔥</span>
+          </h1>
         </div>
-        <div class="bullet-item">
-          <span>❄️</span>
-          <span><b>Great for warming muscles</b> on them freezing cold morning kick-offs.</span>
+        <div class="hero-tagline">The Triple-Threat Thermal Engine</div>
+        <div class="hero-subline">Pre-Match Fire &bull; In-Game Furnace &bull; Post-Shower Reheat</div>
+
+        <div class="pillars-grid">
+          <div class="pillar-item">
+            <span class="pillar-icon">🔥</span>
+            <div class="pillar-text">
+              <strong>Pure Concentrated Oil</strong>
+              No aerosol gas or watery creams—just deep, long-lasting heat in a 30ml dropper.
+            </div>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-icon">❄️</span>
+            <div class="pillar-text">
+              <strong>Cold Kick-Off Ready</strong>
+              Built to fire up calves, quads, hamstrings, and lower backs on freezing mornings.
+            </div>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-icon">🥊</span>
+            <div class="pillar-text">
+              <strong>Heavyweight Value</strong>
+              700+ calibrated drops per bottle—packs more punch than Iron Mike in his prime.
+            </div>
+          </div>
         </div>
-        <div class="bullet-item">
-          <span>⚡</span>
-          <span><b>Effective relief</b> for tight calves, stiff hamstrings, and aching lower backs.</span>
+
+        <div class="shake-alert">
+          ⚠️ MANDATORY: SHAKE VIGOROUSLY FOR 30 SECONDS BEFORE EVERY USE TO MIX ACTIVE OILS
         </div>
       </div>
 
-      <div class="punchline-banner">
-        £10 A BOTTLE • PACKS MORE PUNCH THAN IRON MIKE IN HIS PRIME 🥊
+      <div class="section-head">
+        <h2>Select Your Supply Pack</h2>
+        <p>Pay instantly via Monzo Bank Transfer (£0 fee) or Apple Pay / Card. Ordering for delivery? Message your address on WhatsApp after checkout.</p>
       </div>
 
-      <!-- MANDATORY SHAKE WARNING -->
-      <div class="shake-banner">
-        ⚠️ MANDATORY: SHAKE VIGOROUSLY FOR 30 SECONDS EVERY TIME BEFORE USE TO HOMOGENISE ACTIVE SEED OILS
+      <div class="packs-grid">
+
+        <!-- PACK 1: SINGLE BOTTLE -->
+        <article class="pack-card">
+          <div class="pack-media">
+            <img src="SINGLE.jpg" data-fallback="single.jpg" alt="BeSupreme Inferno Single Bottle 30ml" onerror="handleImgFallback(this)">
+            <span class="pack-ribbon ribbon-gold">30ML DROPPER</span>
+          </div>
+          <div class="pack-content">
+            <div class="pack-header-row">
+              <h3 class="pack-name">Single Bottle</h3>
+              <span class="pack-unit-tag">£10.00 / btl</span>
+            </div>
+            <p class="pack-desc">
+              <b>700+ calibrated drops</b> (18–36 full games). Fits straight into your boot bag with zero changing-room choke.
+            </p>
+            <div class="pack-actions">
+              <a href="https://monzo.com/pay/r/christopher-kenneth-reed_CgsqPLO3l6rNy8" target="_blank" rel="noopener noreferrer" class="btn-collect">
+                <span class="btn-main-label">Collect — £10.00 &rarr;</span>
+                <span class="btn-sub-label">Changing Room / Local Handover</span>
+              </a>
+              <a href="https://monzo.com/pay/r/christopher-kenneth-reed_R9T0QX7JOLadoS" target="_blank" rel="noopener noreferrer" class="btn-post">
+                <span class="btn-main-label">Posted — £13.50 &rarr;</span>
+                <span class="btn-sub-label">£10 Bottle + £3.50 Tracked Delivery</span>
+              </a>
+              <a href="https://wa.me/message/W4Y5YBPLFPG6O1" target="_blank" rel="noopener noreferrer" class="btn-wa-outline">
+                💬 Send Address / Order on WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PACK 2: 5-A-SIDE SPECIAL -->
+        <article class="pack-card popular">
+          <div class="pack-media">
+            <img src="5 PACK.jpg" data-fallback="5%20PACK.jpg" alt="BeSupreme Inferno 5-a-Side Special 5x Bottles" onerror="handleImgFallback(this)">
+            <span class="pack-ribbon ribbon-fire">Save £10 &bull; 1 Free</span>
+          </div>
+          <div class="pack-content">
+            <div class="pack-header-row">
+              <h3 class="pack-name">5-a-Side Special</h3>
+              <span class="pack-unit-tag">£8.00 / btl</span>
+            </div>
+            <p class="pack-desc">
+              <b>5x 30ml Bottles</b> (3,500+ total drops). Ideal for your 5-a-side squad or stocking your kit bag for the whole season.
+            </p>
+            <div class="pack-actions">
+              <a href="https://monzo.com/pay/r/christopher-kenneth-reed_Rq81wo1XX1hzcC" target="_blank" rel="noopener noreferrer" class="btn-collect">
+                <span class="btn-main-label">Collect — £40.00 &rarr;</span>
+                <span class="btn-sub-label">Changing Room / Local Handover</span>
+              </a>
+              <a href="https://monzo.com/pay/r/christopher-kenneth-reed_A8j76F5t3UvqAh" target="_blank" rel="noopener noreferrer" class="btn-post">
+                <span class="btn-main-label">Posted — £45.00 &rarr;</span>
+                <span class="btn-sub-label">£40 Pack + £5.00 Tracked Parcel</span>
+              </a>
+              <a href="https://wa.me/message/W4Y5YBPLFPG6O1" target="_blank" rel="noopener noreferrer" class="btn-wa-outline">
+                💬 Send Address / Order on WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PACK 3: 11-A-SIDE SQUAD -->
+        <article class="pack-card">
+          <div class="pack-media">
+            <img src="12 PACK.jpg" data-fallback="12%20PACK.jpg" alt="BeSupreme Inferno 11-a-Side Squad Pack 12x Bottles" onerror="handleImgFallback(this)">
+            <span class="pack-ribbon ribbon-gold">Save £30 &bull; 3 Free</span>
+          </div>
+          <div class="pack-content">
+            <div class="pack-header-row">
+              <h3 class="pack-name">11-a-Side Squad</h3>
+              <span class="pack-unit-tag">£7.50 / btl</span>
+            </div>
+            <p class="pack-desc">
+              <b>12x 30ml Bottles</b> (11 starters + 1 sub/gaffer). Full dressing room cover for Sunday league and grassroots clubs.
+            </p>
+            <div class="pack-actions">
+              <a href="https://monzo.com/pay/r/christopher-kenneth-reed_ncsBB3nBrt1Ig3" target="_blank" rel="noopener noreferrer" class="btn-collect">
+                <span class="btn-main-label">Collect — £90.00 &rarr;</span>
+                <span class="btn-sub-label">Changing Room / Local Handover</span>
+              </a>
+              <a href="https://monzo.com/pay/r/christopher-kenneth-reed_c3ZFm86F6bZdXq" target="_blank" rel="noopener noreferrer" class="btn-post">
+                <span class="btn-main-label">Posted — £95.00 &rarr;</span>
+                <span class="btn-sub-label">£90 Pack + £5.00 Tracked Parcel</span>
+              </a>
+              <a href="https://wa.me/message/W4Y5YBPLFPG6O1" target="_blank" rel="noopener noreferrer" class="btn-wa-outline">
+                💬 Send Address / Order on WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
       </div>
 
-      <!-- PRIMARY ACTION BUTTONS -->
-      <div class="cta-container">
-        <div class="cta-grid">
-          <a href="https://monzo.com/pay/r/christopher-kenneth-reed_07VimpMH7qUCBO" target="_blank" rel="noopener noreferrer" class="btn-gold">
-            <span>COLLECTION — £10 &rarr;</span>
-            <span class="btn-note">Changing Room / In-Person Handover</span>
+      <div class="trust-strip">
+        <b>PAID FOR TRACKED DELIVERY?</b> Tap <a href="https://wa.me/message/W4Y5YBPLFPG6O1" target="_blank" rel="noopener noreferrer">Message BeSupreme on WhatsApp</a> with your name &amp; delivery postcode so we can print your Royal Mail label straight away.
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         TAB 2: DOSAGE & INTERACTIVE CALCULATOR (DEDICATED TOP TAB)
+         ======================================================================== -->
+    <section class="tab-panel" id="view-dosage">
+      <div class="section-head">
+        <h2>Dosage Guide &amp; Cost Calculator</h2>
+        <p>Dial in your exact drop count for pre-match warm-ups or post-match recovery, and see how many games one bottle lasts.</p>
+      </div>
+
+      <!-- DOSING STRENGTH TIERS -->
+      <div class="glass-card">
+        <span class="card-kicker">Precision Dropper Guide</span>
+        <h3 class="card-heading">Matchday Dosing Levels (Per Muscle Group)</h3>
+        <div class="dosage-tiers">
+          <div class="tier-box">
+            <div class="tier-drops">4 DROPS</div>
+            <div class="tier-name">Light Warmth</div>
+            <div class="tier-detail">Mild autumn games, quick training sessions, or first-time patch testing.</div>
+          </div>
+          <div class="tier-box">
+            <div class="tier-drops">6 DROPS</div>
+            <div class="tier-name">Standard Matchday</div>
+            <div class="tier-detail">Full 90-minute Sunday morning kick-offs on calves, quads, or hamstrings.</div>
+          </div>
+          <div class="tier-box hot">
+            <div class="tier-drops">8 DROPS</div>
+            <div class="tier-name">Maximum Inferno</div>
+            <div class="tier-detail">Freezing winter pitches &amp; deep vascular heat that roars through full time.</div>
+          </div>
+        </div>
+
+        <div class="info-item" style="margin-top: 14px;">
+          <div class="info-title gold">Pre-Match Timing (20–30 Mins Before Kick-Off)</div>
+          <div class="info-body">
+            Shake vigorously for 30 seconds. Apply drops directly onto skin and massage firmly for <b>30 seconds</b> until absorbed. Heat activates within <b>5 minutes</b> and builds steadily as your heart rate rises.
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-title gold">Post-Match &amp; Next-Day Recovery</div>
+          <div class="info-body">
+            For tight calves, heavy hamstrings, or a stiff lower back: massage in <b>3–5 drops</b> the morning after a match to stimulate local blood flow. Use a maximum of <b>2–3 times per week</b> to prevent skin sensitivity.
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE VALUE & USAGE CALCULATOR -->
+      <div class="glass-card">
+        <span class="card-kicker">Interactive Matchday Tool</span>
+        <h3 class="card-heading">Value &amp; Bottle Lifespan Calculator</h3>
+        <p style="font-size: 0.86rem; color: var(--text-secondary); margin-bottom: 10px;">
+          Tap the muscle groups you treat on matchday and slide your preferred heat intensity:
+        </p>
+
+        <div class="toggle-grid">
+          <button class="muscle-btn active" onclick="toggleMuscle(this)">Both Quads</button>
+          <button class="muscle-btn active" onclick="toggleMuscle(this)">Both Calves</button>
+          <button class="muscle-btn" onclick="toggleMuscle(this)">Hamstrings</button>
+          <button class="muscle-btn" onclick="toggleMuscle(this)">Lower Back</button>
+        </div>
+
+        <div class="slider-wrap">
+          <div class="slider-header">
+            <span>APPLICATION STRENGTH:</span>
+            <span id="slider-label">STANDARD (6 DROPS / AREA)</span>
+          </div>
+          <input type="range" id="dose-slider" min="1" max="3" step="1" value="2" oninput="updateCalc()">
+        </div>
+
+        <div class="calc-readout">
+          <div>
+            <div class="readout-lbl">Dose / Game</div>
+            <div class="readout-val" id="res-dose">12 drops</div>
+          </div>
+          <div>
+            <div class="readout-lbl">Games / Bottle</div>
+            <div class="readout-val gold" id="res-games">60 matches</div>
+          </div>
+          <div>
+            <div class="readout-lbl">Cost / Game</div>
+            <div class="readout-val green" id="res-cost">17p</div>
+          </div>
+        </div>
+        <p style="text-align: center; font-size: 0.75rem; color: var(--text-muted); margin-top: 12px;">
+          *Calculated from ~720 calibrated drops per 30ml dropper bottle at £10 single-bottle price (even lower per game with 5-a-Side &amp; Squad packs).
+        </p>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         TAB 3: HOW TO USE (VIDEO, GROUND RULES, FORMULA HEAVYWEIGHTS)
+         ======================================================================== -->
+    <section class="tab-panel" id="view-howto">
+      <div class="section-head">
+        <h2>How To Use &amp; Ground Rules</h2>
+        <p>Watch the 36-second matchday guide and read the changing-room rules before your first application.</p>
+      </div>
+
+      <!-- 36-SECOND VIDEO -->
+      <div class="video-shell">
+        <div class="video-bar">🔥 36-Second Matchday Application Guide</div>
+        <video id="howto-video" controls playsinline preload="metadata" poster="SINGLE.jpg">
+          <source src="inferno-promo.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <div class="video-steps">
+          <b>1.</b> Shake 30 secs &bull; <b>2.</b> Twist nozzle &amp; apply drops &bull; <b>3.</b> Rub in 30 secs &bull; <b>4.</b> Reseal lid &amp; wash hands
+        </div>
+      </div>
+
+      <!-- MANDATORY GROUND RULES -->
+      <div class="glass-card">
+        <span class="card-kicker">Changing Room Law</span>
+        <h3 class="card-heading">3 Mandatory Safety Rules</h3>
+
+        <div class="info-item">
+          <div class="info-title red">Rule 1: Wash Hands Before Touching Your Tackle</div>
+          <div class="info-body">
+            Capsaicin does not negotiate. Always scrub your hands thoroughly with warm water and soap before taking a pre-match wee—you are needed on the pitch, not in A&amp;E.
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-title red">Rule 2: Never Wrap Treated Skin in Tight Supports</div>
+          <div class="info-body">
+            Do not cover treated areas with airtight neoprene knee sleeves, tight strapping, or plastic wraps. Trapping the thermal oils creates an intense blast furnace. Let the skin breathe.
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-title amber">Rule 3: Start With Lukewarm Shower Water</div>
+          <div class="info-body">
+            Hot water immediately reactivates the warming oils like molten lava. Start your post-match shower with lukewarm water, wash the area with soap, then turn the temperature up.
+          </div>
+        </div>
+      </div>
+
+      <!-- THE FORMULA HEAVYWEIGHTS (25% REMOVED AS REQUESTED) -->
+      <div class="glass-card">
+        <span class="card-kicker">Inside The Bottle</span>
+        <h3 class="card-heading">The Formula Heavyweights</h3>
+
+        <div class="info-item">
+          <div class="info-title gold">&bull; Methyl Salicylate</div>
+          <div class="info-body">Classic wintergreen sports massage warmth engineered for hard-working muscles and joints.</div>
+        </div>
+        <div class="info-item">
+          <div class="info-title gold">&bull; Capsicum Oleoresin</div>
+          <div class="info-body">High-grade chilli extract delivering deep, sustained thermogenic heat that won't sweat off at half-time.</div>
+        </div>
+        <div class="info-item">
+          <div class="info-title gold">&bull; Fast-Absorbing Dry Ester (IPM)</div>
+          <div class="info-body">Eliminates heavy surface greasiness and drives active oils cleanly into the skin.</div>
+        </div>
+        <div class="info-item">
+          <div class="info-title gold">&bull; Menthol Crystals &amp; Clove Bud</div>
+          <div class="info-body">Crisp initial cooling kick followed immediately by deep, long-lasting thermal heat.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         TAB 4: REVIEWS & FIELD TEST RESULTS
+         ======================================================================== -->
+    <section class="tab-panel" id="view-reviews">
+      <div class="section-head">
+        <h2>Player Reviews &amp; Field Tests</h2>
+        <p>Verified results from cold Sunday morning kick-offs, midweek floodlight training, and 5-a-side leagues.</p>
+      </div>
+
+      <div class="glass-card">
+        <span class="card-kicker">Verified Field Test &bull; 30ml Dropper</span>
+        <h3 class="card-heading">Hits In 5 Mins &bull; Stays Lit For Up To 3 Hours</h3>
+        <div class="info-item">
+          <div class="info-body">
+            <b>Real-World Session Log:</b><br>
+            5 drops on calves delivered hard vascular warmth within 5 minutes after a 30-second massage. 8 drops on thighs produced a deep-tissue furnace. Applied at 6:30 PM, trained 7:00–8:00 PM full pelt, and <b>still roared with thermal heat after the shower at 9:30 PM</b>.
+          </div>
+        </div>
+
+        <div class="stat-row">
+          <div class="stat-tile">
+            <span>Precision Yield</span>
+            <strong>700+ Drops</strong>
+          </div>
+          <div class="stat-tile">
+            <span>Air Choke</span>
+            <strong style="color: #00e676;">0% Gas</strong>
+          </div>
+          <div class="stat-tile">
+            <span>Thermal Tail</span>
+            <strong>Up to 3 Hrs</strong>
+          </div>
+          <div class="stat-tile">
+            <span>Bottle Run</span>
+            <strong>18–36 Games</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card">
+        <span class="card-kicker">Dressing Room Verdict</span>
+        <h3 class="card-heading">What Players Are Saying</h3>
+
+        <div class="info-item">
+          <div class="stars">★★★★★</div>
+          <div class="info-body">
+            "Put 5 drops on each calf before a freezing 10:30 AM Sunday kick-off. Proper deep warmth within 5 minutes and my calves stayed loose right through to the 90th minute. Plus nobody in the changing room was coughing their lungs up from spray cans."
+          </div>
+          <div class="reviewer">&mdash; Sunday League Centre-Mid &bull; Essex Vets</div>
+        </div>
+
+        <div class="info-item">
+          <div class="stars">★★★★★</div>
+          <div class="info-body">
+            "Used it before midweek floodlight training at 7 PM. Thought it had worn off by full time until I stepped into the shower at 9:30 PM and it lit straight back up again. Best value bottle in my kit bag."
+          </div>
+          <div class="reviewer">&mdash; Full-Back &bull; Grassroots First Team</div>
+        </div>
+
+        <div class="info-item">
+          <div class="stars">★★★★★</div>
+          <div class="info-body">
+            "Grabbed a 5-pack for our 5-a-side lads. A tiny bit goes a seriously long way—just make sure you listen to the warning and wash your hands properly before heading to the toilets!"
+          </div>
+          <div class="reviewer">&mdash; Tuesday Night 5-a-Side Captain</div>
+        </div>
+
+        <div style="text-align: center; margin-top: 16px;">
+          <a href="https://wa.me/message/W4Y5YBPLFPG6O1" target="_blank" rel="noopener noreferrer" class="btn-wa-outline" style="display: inline-flex; padding: 11px 18px;">
+            🔥 Tried Inferno? Send Your Matchday Review on WhatsApp
           </a>
-          <a href="https://monzo.com/pay/r/christopher-kenneth-reed_6bPPBz2AYzMg8Z" target="_blank" rel="noopener noreferrer" class="btn-fire">
-            <span>TRACKED DELIVERY — £13.50 &rarr;</span>
-            <span class="btn-note">£10 Bottle + £3.50 Royal Mail Tracked</span>
-          </a>
         </div>
-        <div class="btn-subtext">
-          <b>INSTANT BANK TRANSFER • CONTACT REEDY TO GET YOURS FROM THE CHANGING ROOM</b>
-        </div>
+      </div>
+
+      <div class="glass-card">
+        <h3 class="card-heading" style="text-align: center;">Inferno vs High-Street Rubs</h3>
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th class="inferno-col">INFERNO (30ml)</th>
+              <th>Aerosol Spray (150ml)</th>
+              <th>Generic Cream (100g)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>Concentration</b></td>
+              <td class="inferno-col">Undiluted Oil + Capsicum</td>
+              <td>Diluted in gas propellant</td>
+              <td>Standard cream base</td>
+            </tr>
+            <tr>
+              <td><b>Duration</b></td>
+              <td class="inferno-col">Up to 3 Hours</td>
+              <td>20–30 Mins (Fades fast)</td>
+              <td>30–45 Mins max</td>
+            </tr>
+            <tr>
+              <td><b>Changing Room</b></td>
+              <td class="inferno-col">0% Choke Hazard</td>
+              <td>Gasses out 14 teammates</td>
+              <td>Messy white residue</td>
+            </tr>
+            <tr>
+              <td><b>Bottle Life</b></td>
+              <td class="inferno-col">18–36 Matches</td>
+              <td>5–8 Games (mostly gas)</td>
+              <td>10–12 Games</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
-    <!-- VERIFIED PROTOCOL CARD -->
-    <section class="protocol-card">
-      <span class="protocol-badge">VERIFIED PROTOCOL • 30ML PRECISION DROPPER</span>
-      <h2 class="protocol-heading">HITS IN 5 MINS • STAYS LIT FOR UP TO 3 HOURS</h2>
-      
-      <div class="timing-highlight">
-        <b>Real-World Training Test Results:</b><br>
-        5 drops on calves delivered hard vascular warmth in 5 minutes after a good 30-second rub in. 8 drops on thighs created an intense, deep-tissue furnace. Applied at 6:30 PM, trained 7:00–8:00 PM full pelt, and <b>STILL roared with thermal heat after the shower at 9:30 PM</b>.
+    <!-- ========================================================================
+         TAB 5: MATCHDAY FLYERS (TAP TO ZOOM IN FULLSCREEN LIGHTBOX)
+         ======================================================================== -->
+    <section class="tab-panel" id="view-flyers">
+      <div class="section-head">
+        <h2>Matchday Flyers &amp; Dossiers</h2>
+        <p>Tap any flyer below to expand full-screen in crisp high resolution.</p>
       </div>
-
-      <div class="stat-grid">
-        <div class="stat-box">
-          <div class="stat-label">Precision Yield</div>
-          <div class="stat-val">700+ Drops</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-label">Air Choke</div>
-          <div class="stat-val" style="color: #00e676;">0% Gas</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-label">Thermal Tail</div>
-          <div class="stat-val">Up to 3 Hrs</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-label">Matchday Run</div>
-          <div class="stat-val">18–36 Games</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- THE MATCHDAY DOSSIER (TABS) -->
-    <section class="dossier-wrap">
-      <h2 class="section-title">THE CHANGING ROOM DOSSIER</h2>
-      <p class="section-subtitle">Tap the tabs below for technical specs, ground rules, and head-to-head stats.</p>
-
-      <div class="tab-bar">
-        <button class="tab-btn active" onclick="switchTab(0)">1. Dosing &amp; Timing</button>
-        <button class="tab-btn" onclick="switchTab(1)">2. Rules &amp; Actives</button>
-        <button class="tab-btn" onclick="switchTab(2)">3. Over The Counter</button>
-      </div>
-
-      <div class="tab-content">
-        <!-- TAB 1 -->
-        <div class="tab-pane active" id="tab-0">
-          <div class="rule-card">
-            <div class="rule-title gold">PRE-MATCH PROTOCOL (PREVENT THE PULLS)</div>
-            <div class="rule-desc">
-              Apply 20–30 mins before kickoff. Massage firmly for 30 seconds into quads, calves, hamstrings, or lower back until the slick sheen sinks in.
-              <br><br>
-              • <b>Light Warmth:</b> 4 drops per muscle group<br>
-              • <b>Standard Matchday:</b> 6 drops per muscle group<br>
-              • <b>Maximum Inferno:</b> 8 drops per muscle group
-            </div>
-          </div>
-          <div class="rule-card">
-            <div class="rule-title gold">INJURY &amp; SORENESS RECOVERY (KILL DOMS)</div>
-            <div class="rule-desc">
-              For chronic calf tightness, grumbling hamstrings, or stiff lower back: apply <b>3–5 drops</b> the morning after a match to flush stagnant lactic acid. 
-              <br><br>
-              <b>Recommended frequency:</b> Maximum 2 to 3 times per week to prevent desensitisation and skin irritation.
-            </div>
-          </div>
-          <div class="rule-card">
-            <div class="rule-title gold">THE 3-STAGE THERMAL ENGINE</div>
-            <div class="rule-desc">
-              <b>Stage 1 (0–5 Mins):</b> Volatile seed oils hit skin lipids instantly.<br>
-              <b>Stage 2 (In-Game 90–110+ Mins):</b> 1.5M SHU capsicum activates deep vascular flow that won't sweat off.<br>
-              <b>Stage 3 (Shower Reheat):</b> Hot shower water reignites the lipid depot for deep recovery.
-            </div>
-          </div>
-        </div>
-
-        <!-- TAB 2 -->
-        <div class="tab-pane" id="tab-1">
-          <div class="rule-card">
-            <div class="rule-title danger">RULE 1: WASH HANDS BEFORE TOUCHING YOUR TACKLE</div>
-            <div class="rule-desc">Capsaicin does not negotiate. Always scrub your hands with warm water and soap before taking a pre-match wee.</div>
-          </div>
-          <div class="rule-card">
-            <div class="rule-title danger">RULE 2: DO NOT WRAP IN TIGHT SUPPORTS ONCE APPLIED</div>
-            <div class="rule-desc">Never cover treated areas with airtight neoprene knee sleeves, tight bandages, or plastic wraps. Occlusion traps extreme thermal heat and creates an unbearable blast furnace. Let the skin breathe.</div>
-          </div>
-          <div class="rule-card">
-            <div class="rule-title warning">RULE 3: LUKEWARM SHOWER WATER FIRST</div>
-            <div class="rule-desc">Hot water will reignite the capsaicin depot like molten lava. Start with lukewarm water, wash the area with soap, then turn the heat up.</div>
-          </div>
-          <div class="rule-card">
-            <div class="rule-title gold">THE FORMULA HEAVYWEIGHTS</div>
-            <div class="rule-desc">
-              • <b>25% Methyl Salicylate:</b> Heavy-duty WD-40 for human hinges.<br>
-              • <b>1.5M SHU Capsicum Oleoresin:</b> True thermogenic vascular furnace.<br>
-              • <b>Transdermal IPM (Dry Ester):</b> Kills surface greasiness &amp; drives heat in rapidly.<br>
-              • <b>Menthol Crystals &amp; Clove Bud:</b> Instant cooling buzz that blocks initial pain-gate signals.
-            </div>
-          </div>
-        </div>
-
-        <!-- TAB 3 -->
-        <div class="tab-pane" id="tab-2">
-          <table class="compare-table">
-            <thead>
-              <tr>
-                <th>Feature</th>
-                <th class="highlight-col">INFERNO (30ml)</th>
-                <th>Aerosol Spray (150ml)</th>
-                <th>Generic Cream (100g)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><b>Actives</b></td>
-                <td class="highlight-col">~25% + 1.5M SHU Chilli</td>
-                <td>~12% in gas propellant</td>
-                <td>12.8% Salicylate only</td>
-              </tr>
-              <tr>
-                <td><b>Duration</b></td>
-                <td class="highlight-col">3 Hours Sustained</td>
-                <td>20–30 Mins (Dies fast)</td>
-                <td>30–45 Mins max</td>
-              </tr>
-              <tr>
-                <td><b>Changing Room</b></td>
-                <td class="highlight-col">0% Choke Hazard</td>
-                <td>Suffocates 14 teammates</td>
-                <td>Messy white chalk</td>
-              </tr>
-              <tr>
-                <td><b>Bottle Life</b></td>
-                <td class="highlight-col">18–36 Matches</td>
-                <td>5–8 Games (mostly gas)</td>
-                <td>10–12 Games</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- INTERACTIVE VALUE CALCULATOR -->
-    <section class="calc-card">
-      <h2 class="section-title">VALUE &amp; USAGE CALCULATOR</h2>
-      <p class="section-subtitle">Select your target muscle areas and application intensity to see your exact matchday lifespan.</p>
-
-      <div class="toggle-grid">
-        <button class="muscle-btn active" data-drops="1" onclick="toggleMuscle(this)">Both Quads</button>
-        <button class="muscle-btn active" data-drops="1" onclick="toggleMuscle(this)">Both Calves</button>
-        <button class="muscle-btn" data-drops="1" onclick="toggleMuscle(this)">Hamstrings</button>
-        <button class="muscle-btn" data-drops="1" onclick="toggleMuscle(this)">Lower Back</button>
-      </div>
-
-      <div class="slider-wrap">
-        <div class="slider-header">
-          <span>APPLICATION STRENGTH:</span>
-          <span id="slider-label">STANDARD (6 DROPS / AREA)</span>
-        </div>
-        <input type="range" id="dose-slider" min="1" max="3" step="1" value="2" oninput="updateCalc()">
-      </div>
-
-      <div class="calc-results">
-        <div>
-          <div class="res-label">Dose / Game</div>
-          <div class="res-val" id="res-dose">24 drops</div>
-        </div>
-        <div>
-          <div class="res-label">Games / Bottle</div>
-          <div class="res-val gold" id="res-games">30 matches</div>
-        </div>
-        <div>
-          <div class="res-label">Cost / Game</div>
-          <div class="res-val green" id="res-cost">33p</div>
-        </div>
-      </div>
-      <p style="text-align: center; font-size: 0.75rem; color: #787f96; margin-top: 12px;">
-        *Based on ~720 calibrated drops per 30ml dropper bottle. Compare that to £1.00+ blown on half an empty aerosol can!
-      </p>
-    </section>
-
-    <!-- THE MATCHDAY FLYERS & DOSSIERS (CLICKABLE GALLERY) -->
-    <section class="gallery-section">
-      <h2 class="section-title">THE MATCHDAY FLYERS &amp; INTEL</h2>
-      <p class="section-subtitle">Tap any flyer below to inspect the full-size breakdown in high resolution.</p>
 
       <div class="flyers-grid">
-        <!-- FLYER 1 -->
-        <a href="flyerone.jpg" target="_blank" rel="noopener noreferrer" class="flyer-card">
-          <div class="flyer-img-wrap">
-            <img src="flyerone.jpg" alt="Matchday Pre-Match & Day-After Recovery Flyer" loading="lazy">
-            <div class="flyer-overlay">
-              <span class="zoom-badge">🔍 Tap to open full size &rarr;</span>
-            </div>
+        <div class="flyer-tile" onclick="openLightbox('flyerone.jpg', 'Dossier 01 — Matchday Timing & Dosing Protocol')">
+          <div class="flyer-thumb">
+            <img src="flyerone.jpg" data-fallback="FLYERONE.jpg" alt="Matchday Pre-Match & Day-After Recovery Flyer" onerror="handleImgFallback(this)">
+            <span class="flyer-zoom-pill">🔍 Tap to enlarge</span>
           </div>
-          <div class="flyer-caption">
-            <span class="caption-tag">DOSSIER 01</span>
-            <div class="caption-title">Matchday Timing &amp; Dosing Protocol</div>
+          <div class="flyer-meta">
+            <span>Dossier 01</span>
+            <strong>Matchday Timing &amp; Dosing Protocol</strong>
           </div>
-        </a>
+        </div>
 
-        <!-- FLYER 2 -->
-        <a href="flyertwo.jpg" target="_blank" rel="noopener noreferrer" class="flyer-card">
-          <div class="flyer-img-wrap">
-            <img src="flyertwo.jpg" alt="Inferno vs OTC Options Comparison" loading="lazy">
-            <div class="flyer-overlay">
-              <span class="zoom-badge">🔍 Tap to open full size &rarr;</span>
-            </div>
+        <div class="flyer-tile" onclick="openLightbox('flyertwo.jpg', 'Dossier 02 — Heat-To-Heat vs High-Street Rubs')">
+          <div class="flyer-thumb">
+            <img src="flyertwo.jpg" data-fallback="FLYERTWO.jpg" alt="Inferno vs OTC Options Comparison" onerror="handleImgFallback(this)">
+            <span class="flyer-zoom-pill">🔍 Tap to enlarge</span>
           </div>
-          <div class="flyer-caption">
-            <span class="caption-tag">DOSSIER 02</span>
-            <div class="caption-title">The "Heat-To-Heat" vs OTC Rubs</div>
+          <div class="flyer-meta">
+            <span>Dossier 02</span>
+            <strong>The "Heat-To-Heat" vs OTC Rubs</strong>
           </div>
-        </a>
+        </div>
 
-        <!-- FLYER 3 -->
-        <a href="flyerthree.jpg" target="_blank" rel="noopener noreferrer" class="flyer-card">
-          <div class="flyer-img-wrap">
-            <img src="flyerthree.jpg" alt="What's in the Magic Juice & Actives" loading="lazy">
-            <div class="flyer-overlay">
-              <span class="zoom-badge">🔍 Tap to open full size &rarr;</span>
-            </div>
+        <div class="flyer-tile" onclick="openLightbox('flyerthree.jpg', 'Dossier 03 — What is Inside the Bottle')">
+          <div class="flyer-thumb">
+            <img src="flyerthree.jpg" data-fallback="FLYERTHREE.jpg" alt="What's in the Magic Juice & Actives" onerror="handleImgFallback(this)">
+            <span class="flyer-zoom-pill">🔍 Tap to enlarge</span>
           </div>
-          <div class="flyer-caption">
-            <span class="caption-tag">DOSSIER 03</span>
-            <div class="caption-title">What's in the Magic Juice &amp; Actives</div>
+          <div class="flyer-meta">
+            <span>Dossier 03</span>
+            <strong>What's in the Magic Juice &amp; Actives</strong>
           </div>
-        </a>
+        </div>
 
-        <!-- FLYER 4 -->
-        <a href="flyerfour.jpg" target="_blank" rel="noopener noreferrer" class="flyer-card">
-          <div class="flyer-img-wrap">
-            <img src="flyerfour.jpg" alt="How to Use & What to Expect Pitch Flyer" loading="lazy">
-            <div class="flyer-overlay">
-              <span class="zoom-badge">🔍 Tap to open full size &rarr;</span>
-            </div>
+        <div class="flyer-tile" onclick="openLightbox('flyerfour.jpg', 'Dossier 04 — How To Use & What To Expect')">
+          <div class="flyer-thumb">
+            <img src="flyerfour.jpg" data-fallback="FLYERFOUR.jpg" alt="How to Use & What to Expect Pitch Flyer" onerror="handleImgFallback(this)">
+            <span class="flyer-zoom-pill">🔍 Tap to enlarge</span>
           </div>
-          <div class="flyer-caption">
-            <span class="caption-tag">DOSSIER 04</span>
-            <div class="caption-title">How To Use &amp; What To Expect</div>
+          <div class="flyer-meta">
+            <span>Dossier 04</span>
+            <strong>How To Use &amp; What To Expect</strong>
           </div>
-        </a>
+        </div>
 
-        <!-- FLYER 5 -->
-        <a href="flyerfive.jpg" target="_blank" rel="noopener noreferrer" class="flyer-card">
-          <div class="flyer-img-wrap">
-            <img src="flyerfive.jpg" alt="Upgraded Ingredients & Changing Room Warnings" loading="lazy">
-            <div class="flyer-overlay">
-              <span class="zoom-badge">🔍 Tap to open full size &rarr;</span>
-            </div>
+        <div class="flyer-tile" onclick="openLightbox('flyerfive.jpg', 'Dossier 05 — Formula Heavyweights & Ground Rules')">
+          <div class="flyer-thumb">
+            <img src="flyerfive.jpg" data-fallback="FLYERFIVE.jpg" alt="Upgraded Ingredients & Changing Room Warnings" onerror="handleImgFallback(this)">
+            <span class="flyer-zoom-pill">🔍 Tap to enlarge</span>
           </div>
-          <div class="flyer-caption">
-            <span class="caption-tag">DOSSIER 05</span>
-            <div class="caption-title">Upgraded Actives &amp; Tackle Warnings</div>
+          <div class="flyer-meta">
+            <span>Dossier 05</span>
+            <strong>Upgraded Actives &amp; Tackle Warnings</strong>
           </div>
-        </a>
+        </div>
 
-        <!-- FLYER 6 -->
-        <a href="flyersix.jpg" target="_blank" rel="noopener noreferrer" class="flyer-card">
-          <div class="flyer-img-wrap">
-            <img src="flyersix.jpg" alt="Weekday Rehab & Strain Protocol Flyer" loading="lazy">
-            <div class="flyer-overlay">
-              <span class="zoom-badge">🔍 Tap to open full size &rarr;</span>
-            </div>
+        <div class="flyer-tile" onclick="openLightbox('flyersix.jpg', 'Dossier 06 — Midweek Recovery & Rehab Protocol')">
+          <div class="flyer-thumb">
+            <img src="flyersix.jpg" data-fallback="FLYERSIX.jpg" alt="Weekday Rehab & Strain Protocol Flyer" onerror="handleImgFallback(this)">
+            <span class="flyer-zoom-pill">🔍 Tap to enlarge</span>
           </div>
-          <div class="flyer-caption">
-            <span class="caption-tag">DOSSIER 06</span>
-            <div class="caption-title">Midweek Rehab &amp; Strain Protocol</div>
+          <div class="flyer-meta">
+            <span>Dossier 06</span>
+            <strong>Midweek Rehab &amp; Strain Protocol</strong>
           </div>
-        </a>
+        </div>
       </div>
     </section>
 
-    <!-- ORDER & CHECKOUT SECTION -->
-    <section class="supply-card">
-      <h2 class="section-title">SECURE YOUR SUPPLY</h2>
-      <p class="section-subtitle">Grab a bottle for matchday delivery or tracked Royal Mail dispatch.</p>
-
-      <div class="cta-container" style="margin: 16px auto;">
-        <div class="cta-grid">
-          <a href="https://monzo.com/pay/r/christopher-kenneth-reed_07VimpMH7qUCBO" target="_blank" rel="noopener noreferrer" class="btn-gold">
-            <span>COLLECTION — £10 &rarr;</span>
-            <span class="btn-note">Changing Room / In-Person Handover</span>
-          </a>
-          <a href="https://monzo.com/pay/r/christopher-kenneth-reed_6bPPBz2AYzMg8Z" target="_blank" rel="noopener noreferrer" class="btn-fire">
-            <span>TRACKED DELIVERY — £13.50 &rarr;</span>
-            <span class="btn-note">£10 Bottle + £3.50 Royal Mail Tracked</span>
-          </a>
-        </div>
-        <div class="btn-subtext">
-          <b>INSTANT BANK TRANSFER • CONTACT REEDY TO GET YOURS FROM THE CHANGING ROOM</b>
-        </div>
+    <!-- ========================================================================
+         PERSISTENT LUXURY FOOTER
+         ======================================================================== -->
+    <footer class="footer-card">
+      <div class="section-head" style="margin-bottom: 10px;">
+        <h2>Direct Orders, Club Deals &amp; Postage</h2>
+        <p>Need custom squad quantities, club sponsorship info, or want to send your delivery address? Message BeSupreme directly on WhatsApp.</p>
       </div>
 
-      <div class="support-box">
-        <b>Club Bulk Orders &amp; Questions:</b><br>
+      <a href="https://wa.me/message/W4Y5YBPLFPG6O1" target="_blank" rel="noopener noreferrer" class="btn-wa-primary">
+        <span>💬 Message BeSupreme on WhatsApp &rarr;</span>
+      </a>
+
+      <div class="contact-strip">
+        <b>Official Channels:</b><br>
+        WhatsApp Business: <a href="https://wa.me/message/W4Y5YBPLFPG6O1" target="_blank" rel="noopener noreferrer">Open Chat &amp; Product Catalogue</a><br>
         Email: <a href="mailto:besupreme.orders@outlook.com">besupreme.orders@outlook.com</a>
       </div>
 
-      <p class="disclaimer-text">
-        *Product label aesthetics and packaging details may differ slightly from promotional mockups due to small-batch production runs. External athletic liniment for sports massage. Do not use on broken skin, face, or groin.
+      <p class="legal-note">
+        *Product label aesthetics and packaging details may differ slightly from promotional mockups due to small-batch production runs. BeSupreme INFERNO is a cosmetic athletic warming massage oil for external use only. Always perform a small patch test before full application. Do not apply to broken, irritated, or sensitive skin, face, eyes, or groin. Keep out of reach of children.
       </p>
-    </section>
+    </footer>
 
   </main>
 
+  <!-- FULLSCREEN LIGHTBOX FOR FLYERS -->
+  <div class="lightbox" id="flyer-lightbox" onclick="closeLightbox(event)">
+    <div class="lightbox-top" onclick="event.stopPropagation()">
+      <div class="lightbox-caption" id="lightbox-title">Matchday Flyer</div>
+      <button class="lightbox-close" onclick="closeLightbox(event, true)">✕ Close</button>
+    </div>
+    <div class="lightbox-img-box" onclick="event.stopPropagation()">
+      <img id="lightbox-img" src="" alt="Full Size Matchday Flyer">
+    </div>
+  </div>
+
+  <!-- FLOATING WHATSAPP DOCK -->
+  <a href="https://wa.me/message/W4Y5YBPLFPG6O1" target="_blank" rel="noopener noreferrer" class="wa-dock">
+    <span>💬 Order / WhatsApp</span>
+  </a>
+
   <script>
-    // TAB SWITCHER
-    function switchTab(index) {
-      const tabs = document.querySelectorAll('.tab-btn');
-      const panes = document.querySelectorAll('.tab-pane');
-      tabs.forEach((t, i) => t.classList.toggle('active', i === index));
-      panes.forEach((p, i) => p.classList.toggle('active', i === index));
+    // 5-TAB NAVIGATION SWITCHER
+    function switchView(tabName) {
+      const vid = document.getElementById('howto-video');
+      if (vid && tabName !== 'howto') {
+        vid.pause();
+      }
+
+      document.querySelectorAll('.nav-pill').forEach(pill => {
+        pill.classList.toggle('active', pill.getAttribute('data-tab') === tabName);
+      });
+
+      document.querySelectorAll('.tab-panel').forEach(panel => {
+        panel.classList.toggle('active', panel.id === 'view-' + tabName);
+      });
+
+      const dock = document.querySelector('.nav-dock');
+      if (dock) {
+        dock.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     }
 
-    // CALCULATOR LOGIC
+    // AUTOMATIC CASE/EXTENSION FALLBACK FOR LOCAL & GITHUB IMAGES
+    function handleImgFallback(img) {
+      if (!img.dataset.triedFallback && img.dataset.fallback) {
+        img.dataset.triedFallback = 'true';
+        img.src = img.dataset.fallback;
+        return;
+      }
+      // Clean styled placeholder if previewed locally without image files in same folder
+      img.style.display = 'none';
+      const parent = img.parentElement;
+      if (parent && !parent.querySelector('.img-placeholder')) {
+        const ph = document.createElement('div');
+        ph.className = 'img-placeholder';
+        ph.style.cssText = 'width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;text-align:center;color:#d4af37;font-family:Oswald,sans-serif;letter-spacing:1px;';
+        ph.innerHTML = '<div style="font-size:2rem;margin-bottom:6px;">🔥</div><div style="font-size:0.85rem;text-transform:uppercase;">' + (img.alt || 'BeSupreme Inferno') + '</div><div style="font-size:0.68rem;color:#9ba1b0;font-family:Inter,sans-serif;margin-top:4px;">Loads automatically once uploaded to GitHub</div>';
+        parent.appendChild(ph);
+      }
+    }
+
+    // FULLSCREEN LIGHTBOX FOR FLYERS
+    function openLightbox(src, title) {
+      const lb = document.getElementById('flyer-lightbox');
+      const lbImg = document.getElementById('lightbox-img');
+      const lbTitle = document.getElementById('lightbox-title');
+      lbImg.src = src;
+      lbTitle.textContent = title;
+      lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox(e, force) {
+      if (force || e.target.id === 'flyer-lightbox') {
+        const lb = document.getElementById('flyer-lightbox');
+        lb.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+    }
+
+    // DOSAGE & VALUE CALCULATOR
     function toggleMuscle(btn) {
       btn.classList.toggle('active');
       updateCalc();
@@ -1115,7 +1721,7 @@
 
     function updateCalc() {
       const activeMuscles = document.querySelectorAll('.muscle-btn.active').length;
-      const sliderVal = parseInt(document.getElementById('dose-slider').value);
+      const sliderVal = parseInt(document.getElementById('dose-slider').value, 10);
       const label = document.getElementById('slider-label');
 
       let dropsPerArea = 6;
@@ -1130,4 +1736,18 @@
         label.innerText = 'MAXIMUM INFERNO (8 DROPS / AREA)';
       }
 
-      const areas
+      const areas = activeMuscles > 0 ? activeMuscles : 1;
+      const totalDrops = areas * dropsPerArea;
+      const totalGames = Math.floor(720 / totalDrops);
+      const costPerGame = Math.round((10 / totalGames) * 100);
+
+      document.getElementById('res-dose').innerText = totalDrops + ' drops';
+      document.getElementById('res-games').innerText = totalGames + ' matches';
+      document.getElementById('res-cost').innerText = costPerGame + 'p';
+    }
+
+    // INITIALIZE CALCULATOR
+    updateCalc();
+  </script>
+</body>
+</html>
